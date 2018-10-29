@@ -1,4 +1,5 @@
-
+![](https://github.com/mostafa272/Modern-Portfolio/blob/master/banner-772x250.png)                        
+                  
 Welcome to the Modern-Portfolio wiki!
                                                                          
 The Modern Portfolio is a simple widget that displays posts as portfolios based on different filters.It is a very 
